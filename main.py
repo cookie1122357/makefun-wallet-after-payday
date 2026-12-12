@@ -4,9 +4,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Yesterday I held a whole paycheck; today I'm three receipts, a "
-    "gym membership he'll never use, and enough coins to make bus "
-    "fare feel like a negotiation."
+    "Payday I was fat and full of promises; by morning he'd bought "
+    "concert tickets, paid the rent late, and left me with coins that "
+    "rattle like an apology."
 )
 LIMIT = 200
 
